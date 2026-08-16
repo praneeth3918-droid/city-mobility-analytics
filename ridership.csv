@@ -1,0 +1,901 @@
+date,route,primary_zone,ridership
+2026-06-01,Route 1,Gachibowli,1241
+2026-06-01,Route 2,LB Nagar,3186
+2026-06-01,Route 3,Dilsukhnagar,1240
+2026-06-01,Route 4,Hitech City,1294
+2026-06-01,Route 5,Mehdipatnam,3493
+2026-06-01,Route 6,Secunderabad,2364
+2026-06-01,Route 7,Kukatpally,764
+2026-06-01,Route 8,Gachibowli,2270
+2026-06-01,Route 9,Mehdipatnam,2159
+2026-06-01,Route 10,Kukatpally,1358
+2026-06-01,Route 11,Hitech City,787
+2026-06-01,Route 12,Gachibowli,1715
+2026-06-01,Route 13,Hitech City,2783
+2026-06-01,Route 14,Gachibowli,3517
+2026-06-01,Route 15,Gachibowli,2936
+2026-06-02,Route 1,Gachibowli,587
+2026-06-02,Route 2,LB Nagar,1574
+2026-06-02,Route 3,Dilsukhnagar,2469
+2026-06-02,Route 4,Hitech City,1422
+2026-06-02,Route 5,Mehdipatnam,2207
+2026-06-02,Route 6,Secunderabad,1701
+2026-06-02,Route 7,Kukatpally,2660
+2026-06-02,Route 8,Gachibowli,1432
+2026-06-02,Route 9,Mehdipatnam,1996
+2026-06-02,Route 10,Kukatpally,2264
+2026-06-02,Route 11,Hitech City,3449
+2026-06-02,Route 12,Gachibowli,2491
+2026-06-02,Route 13,Hitech City,2494
+2026-06-02,Route 14,Gachibowli,837
+2026-06-02,Route 15,Gachibowli,2994
+2026-06-03,Route 1,Gachibowli,2158
+2026-06-03,Route 2,LB Nagar,1518
+2026-06-03,Route 3,Dilsukhnagar,2014
+2026-06-03,Route 4,Hitech City,1003
+2026-06-03,Route 5,Mehdipatnam,1852
+2026-06-03,Route 6,Secunderabad,1685
+2026-06-03,Route 7,Kukatpally,1069
+2026-06-03,Route 8,Gachibowli,639
+2026-06-03,Route 9,Mehdipatnam,998
+2026-06-03,Route 10,Kukatpally,930
+2026-06-03,Route 11,Hitech City,1381
+2026-06-03,Route 12,Gachibowli,3238
+2026-06-03,Route 13,Hitech City,1868
+2026-06-03,Route 14,Gachibowli,2889
+2026-06-03,Route 15,Gachibowli,2762
+2026-06-04,Route 1,Gachibowli,1463
+2026-06-04,Route 2,LB Nagar,1951
+2026-06-04,Route 3,Dilsukhnagar,2919
+2026-06-04,Route 4,Hitech City,3148
+2026-06-04,Route 5,Mehdipatnam,3128
+2026-06-04,Route 6,Secunderabad,1366
+2026-06-04,Route 7,Kukatpally,825
+2026-06-04,Route 8,Gachibowli,3264
+2026-06-04,Route 9,Mehdipatnam,3407
+2026-06-04,Route 10,Kukatpally,3155
+2026-06-04,Route 11,Hitech City,1103
+2026-06-04,Route 12,Gachibowli,3277
+2026-06-04,Route 13,Hitech City,1795
+2026-06-04,Route 14,Gachibowli,1258
+2026-06-04,Route 15,Gachibowli,3280
+2026-06-05,Route 1,Gachibowli,1116
+2026-06-05,Route 2,LB Nagar,1973
+2026-06-05,Route 3,Dilsukhnagar,3038
+2026-06-05,Route 4,Hitech City,3524
+2026-06-05,Route 5,Mehdipatnam,2861
+2026-06-05,Route 6,Secunderabad,2587
+2026-06-05,Route 7,Kukatpally,1097
+2026-06-05,Route 8,Gachibowli,2314
+2026-06-05,Route 9,Mehdipatnam,782
+2026-06-05,Route 10,Kukatpally,2116
+2026-06-05,Route 11,Hitech City,3206
+2026-06-05,Route 12,Gachibowli,986
+2026-06-05,Route 13,Hitech City,3054
+2026-06-05,Route 14,Gachibowli,3246
+2026-06-05,Route 15,Gachibowli,1701
+2026-06-06,Route 1,Gachibowli,871
+2026-06-06,Route 2,LB Nagar,717
+2026-06-06,Route 3,Dilsukhnagar,799
+2026-06-06,Route 4,Hitech City,623
+2026-06-06,Route 5,Mehdipatnam,695
+2026-06-06,Route 6,Secunderabad,1169
+2026-06-06,Route 7,Kukatpally,1007
+2026-06-06,Route 8,Gachibowli,519
+2026-06-06,Route 9,Mehdipatnam,1274
+2026-06-06,Route 10,Kukatpally,2118
+2026-06-06,Route 11,Hitech City,1030
+2026-06-06,Route 12,Gachibowli,1476
+2026-06-06,Route 13,Hitech City,1435
+2026-06-06,Route 14,Gachibowli,2525
+2026-06-06,Route 15,Gachibowli,1946
+2026-06-07,Route 1,Gachibowli,1970
+2026-06-07,Route 2,LB Nagar,1502
+2026-06-07,Route 3,Dilsukhnagar,1238
+2026-06-07,Route 4,Hitech City,1590
+2026-06-07,Route 5,Mehdipatnam,835
+2026-06-07,Route 6,Secunderabad,1536
+2026-06-07,Route 7,Kukatpally,1818
+2026-06-07,Route 8,Gachibowli,1541
+2026-06-07,Route 9,Mehdipatnam,1049
+2026-06-07,Route 10,Kukatpally,797
+2026-06-07,Route 11,Hitech City,1461
+2026-06-07,Route 12,Gachibowli,1213
+2026-06-07,Route 13,Hitech City,1226
+2026-06-07,Route 14,Gachibowli,788
+2026-06-07,Route 15,Gachibowli,495
+2026-06-08,Route 1,Gachibowli,1850
+2026-06-08,Route 2,LB Nagar,3122
+2026-06-08,Route 3,Dilsukhnagar,2937
+2026-06-08,Route 4,Hitech City,3019
+2026-06-08,Route 5,Mehdipatnam,2478
+2026-06-08,Route 6,Secunderabad,2613
+2026-06-08,Route 7,Kukatpally,3005
+2026-06-08,Route 8,Gachibowli,1253
+2026-06-08,Route 9,Mehdipatnam,1077
+2026-06-08,Route 10,Kukatpally,3181
+2026-06-08,Route 11,Hitech City,2223
+2026-06-08,Route 12,Gachibowli,2190
+2026-06-08,Route 13,Hitech City,3460
+2026-06-08,Route 14,Gachibowli,3262
+2026-06-08,Route 15,Gachibowli,2834
+2026-06-09,Route 1,Gachibowli,680
+2026-06-09,Route 2,LB Nagar,1074
+2026-06-09,Route 3,Dilsukhnagar,3228
+2026-06-09,Route 4,Hitech City,1719
+2026-06-09,Route 5,Mehdipatnam,2028
+2026-06-09,Route 6,Secunderabad,2760
+2026-06-09,Route 7,Kukatpally,2608
+2026-06-09,Route 8,Gachibowli,1132
+2026-06-09,Route 9,Mehdipatnam,1197
+2026-06-09,Route 10,Kukatpally,1441
+2026-06-09,Route 11,Hitech City,2816
+2026-06-09,Route 12,Gachibowli,654
+2026-06-09,Route 13,Hitech City,2780
+2026-06-09,Route 14,Gachibowli,1903
+2026-06-09,Route 15,Gachibowli,1002
+2026-06-10,Route 1,Gachibowli,2643
+2026-06-10,Route 2,LB Nagar,3153
+2026-06-10,Route 3,Dilsukhnagar,896
+2026-06-10,Route 4,Hitech City,1381
+2026-06-10,Route 5,Mehdipatnam,2913
+2026-06-10,Route 6,Secunderabad,2971
+2026-06-10,Route 7,Kukatpally,2129
+2026-06-10,Route 8,Gachibowli,2999
+2026-06-10,Route 9,Mehdipatnam,3347
+2026-06-10,Route 10,Kukatpally,2586
+2026-06-10,Route 11,Hitech City,1459
+2026-06-10,Route 12,Gachibowli,1052
+2026-06-10,Route 13,Hitech City,988
+2026-06-10,Route 14,Gachibowli,1680
+2026-06-10,Route 15,Gachibowli,1310
+2026-06-11,Route 1,Gachibowli,1524
+2026-06-11,Route 2,LB Nagar,1083
+2026-06-11,Route 3,Dilsukhnagar,1487
+2026-06-11,Route 4,Hitech City,2279
+2026-06-11,Route 5,Mehdipatnam,1642
+2026-06-11,Route 6,Secunderabad,2323
+2026-06-11,Route 7,Kukatpally,2226
+2026-06-11,Route 8,Gachibowli,1128
+2026-06-11,Route 9,Mehdipatnam,1177
+2026-06-11,Route 10,Kukatpally,1244
+2026-06-11,Route 11,Hitech City,3005
+2026-06-11,Route 12,Gachibowli,1442
+2026-06-11,Route 13,Hitech City,2817
+2026-06-11,Route 14,Gachibowli,1716
+2026-06-11,Route 15,Gachibowli,1221
+2026-06-12,Route 1,Gachibowli,2540
+2026-06-12,Route 2,LB Nagar,3233
+2026-06-12,Route 3,Dilsukhnagar,1507
+2026-06-12,Route 4,Hitech City,3075
+2026-06-12,Route 5,Mehdipatnam,1549
+2026-06-12,Route 6,Secunderabad,2377
+2026-06-12,Route 7,Kukatpally,1377
+2026-06-12,Route 8,Gachibowli,3055
+2026-06-12,Route 9,Mehdipatnam,3004
+2026-06-12,Route 10,Kukatpally,1640
+2026-06-12,Route 11,Hitech City,2760
+2026-06-12,Route 12,Gachibowli,2633
+2026-06-12,Route 13,Hitech City,3330
+2026-06-12,Route 14,Gachibowli,2586
+2026-06-12,Route 15,Gachibowli,2795
+2026-06-13,Route 1,Gachibowli,1482
+2026-06-13,Route 2,LB Nagar,1681
+2026-06-13,Route 3,Dilsukhnagar,1359
+2026-06-13,Route 4,Hitech City,1528
+2026-06-13,Route 5,Mehdipatnam,1865
+2026-06-13,Route 6,Secunderabad,1663
+2026-06-13,Route 7,Kukatpally,2241
+2026-06-13,Route 8,Gachibowli,1347
+2026-06-13,Route 9,Mehdipatnam,874
+2026-06-13,Route 10,Kukatpally,1233
+2026-06-13,Route 11,Hitech City,1412
+2026-06-13,Route 12,Gachibowli,1899
+2026-06-13,Route 13,Hitech City,832
+2026-06-13,Route 14,Gachibowli,632
+2026-06-13,Route 15,Gachibowli,1450
+2026-06-14,Route 1,Gachibowli,1608
+2026-06-14,Route 2,LB Nagar,868
+2026-06-14,Route 3,Dilsukhnagar,2201
+2026-06-14,Route 4,Hitech City,2153
+2026-06-14,Route 5,Mehdipatnam,1174
+2026-06-14,Route 6,Secunderabad,1995
+2026-06-14,Route 7,Kukatpally,1318
+2026-06-14,Route 8,Gachibowli,915
+2026-06-14,Route 9,Mehdipatnam,1993
+2026-06-14,Route 10,Kukatpally,1008
+2026-06-14,Route 11,Hitech City,966
+2026-06-14,Route 12,Gachibowli,964
+2026-06-14,Route 13,Hitech City,1680
+2026-06-14,Route 14,Gachibowli,1721
+2026-06-14,Route 15,Gachibowli,1565
+2026-06-15,Route 1,Gachibowli,2649
+2026-06-15,Route 2,LB Nagar,1718
+2026-06-15,Route 3,Dilsukhnagar,3533
+2026-06-15,Route 4,Hitech City,2208
+2026-06-15,Route 5,Mehdipatnam,1973
+2026-06-15,Route 6,Secunderabad,3204
+2026-06-15,Route 7,Kukatpally,2858
+2026-06-15,Route 8,Gachibowli,3188
+2026-06-15,Route 9,Mehdipatnam,1901
+2026-06-15,Route 10,Kukatpally,1435
+2026-06-15,Route 11,Hitech City,1214
+2026-06-15,Route 12,Gachibowli,2388
+2026-06-15,Route 13,Hitech City,1859
+2026-06-15,Route 14,Gachibowli,1246
+2026-06-15,Route 15,Gachibowli,2330
+2026-06-16,Route 1,Gachibowli,2270
+2026-06-16,Route 2,LB Nagar,890
+2026-06-16,Route 3,Dilsukhnagar,3320
+2026-06-16,Route 4,Hitech City,2363
+2026-06-16,Route 5,Mehdipatnam,2521
+2026-06-16,Route 6,Secunderabad,2557
+2026-06-16,Route 7,Kukatpally,3661
+2026-06-16,Route 8,Gachibowli,1453
+2026-06-16,Route 9,Mehdipatnam,1229
+2026-06-16,Route 10,Kukatpally,3377
+2026-06-16,Route 11,Hitech City,968
+2026-06-16,Route 12,Gachibowli,2875
+2026-06-16,Route 13,Hitech City,3309
+2026-06-16,Route 14,Gachibowli,2360
+2026-06-16,Route 15,Gachibowli,1026
+2026-06-17,Route 1,Gachibowli,1713
+2026-06-17,Route 2,LB Nagar,2850
+2026-06-17,Route 3,Dilsukhnagar,1945
+2026-06-17,Route 4,Hitech City,1241
+2026-06-17,Route 5,Mehdipatnam,1269
+2026-06-17,Route 6,Secunderabad,2528
+2026-06-17,Route 7,Kukatpally,2823
+2026-06-17,Route 8,Gachibowli,2000
+2026-06-17,Route 9,Mehdipatnam,917
+2026-06-17,Route 10,Kukatpally,2044
+2026-06-17,Route 11,Hitech City,3551
+2026-06-17,Route 12,Gachibowli,846
+2026-06-17,Route 13,Hitech City,2881
+2026-06-17,Route 14,Gachibowli,1186
+2026-06-17,Route 15,Gachibowli,1887
+2026-06-18,Route 1,Gachibowli,1565
+2026-06-18,Route 2,LB Nagar,3296
+2026-06-18,Route 3,Dilsukhnagar,1556
+2026-06-18,Route 4,Hitech City,3333
+2026-06-18,Route 5,Mehdipatnam,858
+2026-06-18,Route 6,Secunderabad,1972
+2026-06-18,Route 7,Kukatpally,1185
+2026-06-18,Route 8,Gachibowli,2767
+2026-06-18,Route 9,Mehdipatnam,2583
+2026-06-18,Route 10,Kukatpally,2590
+2026-06-18,Route 11,Hitech City,1975
+2026-06-18,Route 12,Gachibowli,2185
+2026-06-18,Route 13,Hitech City,3118
+2026-06-18,Route 14,Gachibowli,1540
+2026-06-18,Route 15,Gachibowli,1372
+2026-06-19,Route 1,Gachibowli,2686
+2026-06-19,Route 2,LB Nagar,1546
+2026-06-19,Route 3,Dilsukhnagar,2711
+2026-06-19,Route 4,Hitech City,1259
+2026-06-19,Route 5,Mehdipatnam,2735
+2026-06-19,Route 6,Secunderabad,2641
+2026-06-19,Route 7,Kukatpally,2110
+2026-06-19,Route 8,Gachibowli,3351
+2026-06-19,Route 9,Mehdipatnam,2213
+2026-06-19,Route 10,Kukatpally,1650
+2026-06-19,Route 11,Hitech City,1241
+2026-06-19,Route 12,Gachibowli,2447
+2026-06-19,Route 13,Hitech City,1916
+2026-06-19,Route 14,Gachibowli,2963
+2026-06-19,Route 15,Gachibowli,1569
+2026-06-20,Route 1,Gachibowli,588
+2026-06-20,Route 2,LB Nagar,1716
+2026-06-20,Route 3,Dilsukhnagar,766
+2026-06-20,Route 4,Hitech City,1149
+2026-06-20,Route 5,Mehdipatnam,694
+2026-06-20,Route 6,Secunderabad,1957
+2026-06-20,Route 7,Kukatpally,2086
+2026-06-20,Route 8,Gachibowli,449
+2026-06-20,Route 9,Mehdipatnam,411
+2026-06-20,Route 10,Kukatpally,1533
+2026-06-20,Route 11,Hitech City,1103
+2026-06-20,Route 12,Gachibowli,681
+2026-06-20,Route 13,Hitech City,1469
+2026-06-20,Route 14,Gachibowli,491
+2026-06-20,Route 15,Gachibowli,1158
+2026-06-21,Route 1,Gachibowli,1356
+2026-06-21,Route 2,LB Nagar,2330
+2026-06-21,Route 3,Dilsukhnagar,1369
+2026-06-21,Route 4,Hitech City,2083
+2026-06-21,Route 5,Mehdipatnam,659
+2026-06-21,Route 6,Secunderabad,1764
+2026-06-21,Route 7,Kukatpally,668
+2026-06-21,Route 8,Gachibowli,1864
+2026-06-21,Route 9,Mehdipatnam,1084
+2026-06-21,Route 10,Kukatpally,1264
+2026-06-21,Route 11,Hitech City,1381
+2026-06-21,Route 12,Gachibowli,1612
+2026-06-21,Route 13,Hitech City,1745
+2026-06-21,Route 14,Gachibowli,2074
+2026-06-21,Route 15,Gachibowli,1148
+2026-06-22,Route 1,Gachibowli,2985
+2026-06-22,Route 2,LB Nagar,3489
+2026-06-22,Route 3,Dilsukhnagar,3175
+2026-06-22,Route 4,Hitech City,1195
+2026-06-22,Route 5,Mehdipatnam,3363
+2026-06-22,Route 6,Secunderabad,2570
+2026-06-22,Route 7,Kukatpally,2968
+2026-06-22,Route 8,Gachibowli,965
+2026-06-22,Route 9,Mehdipatnam,2272
+2026-06-22,Route 10,Kukatpally,2200
+2026-06-22,Route 11,Hitech City,2689
+2026-06-22,Route 12,Gachibowli,957
+2026-06-22,Route 13,Hitech City,3111
+2026-06-22,Route 14,Gachibowli,2114
+2026-06-22,Route 15,Gachibowli,1395
+2026-06-23,Route 1,Gachibowli,2542
+2026-06-23,Route 2,LB Nagar,2091
+2026-06-23,Route 3,Dilsukhnagar,1009
+2026-06-23,Route 4,Hitech City,3193
+2026-06-23,Route 5,Mehdipatnam,2418
+2026-06-23,Route 6,Secunderabad,2222
+2026-06-23,Route 7,Kukatpally,1956
+2026-06-23,Route 8,Gachibowli,1953
+2026-06-23,Route 9,Mehdipatnam,1236
+2026-06-23,Route 10,Kukatpally,1659
+2026-06-23,Route 11,Hitech City,954
+2026-06-23,Route 12,Gachibowli,2010
+2026-06-23,Route 13,Hitech City,1595
+2026-06-23,Route 14,Gachibowli,2105
+2026-06-23,Route 15,Gachibowli,3221
+2026-06-24,Route 1,Gachibowli,2155
+2026-06-24,Route 2,LB Nagar,2169
+2026-06-24,Route 3,Dilsukhnagar,2244
+2026-06-24,Route 4,Hitech City,1297
+2026-06-24,Route 5,Mehdipatnam,715
+2026-06-24,Route 6,Secunderabad,3226
+2026-06-24,Route 7,Kukatpally,2603
+2026-06-24,Route 8,Gachibowli,2764
+2026-06-24,Route 9,Mehdipatnam,3127
+2026-06-24,Route 10,Kukatpally,3048
+2026-06-24,Route 11,Hitech City,1656
+2026-06-24,Route 12,Gachibowli,1688
+2026-06-24,Route 13,Hitech City,2016
+2026-06-24,Route 14,Gachibowli,2011
+2026-06-24,Route 15,Gachibowli,2618
+2026-06-25,Route 1,Gachibowli,1895
+2026-06-25,Route 2,LB Nagar,2251
+2026-06-25,Route 3,Dilsukhnagar,1311
+2026-06-25,Route 4,Hitech City,1814
+2026-06-25,Route 5,Mehdipatnam,3519
+2026-06-25,Route 6,Secunderabad,2740
+2026-06-25,Route 7,Kukatpally,1168
+2026-06-25,Route 8,Gachibowli,2809
+2026-06-25,Route 9,Mehdipatnam,2289
+2026-06-25,Route 10,Kukatpally,2244
+2026-06-25,Route 11,Hitech City,1889
+2026-06-25,Route 12,Gachibowli,2209
+2026-06-25,Route 13,Hitech City,2434
+2026-06-25,Route 14,Gachibowli,3072
+2026-06-25,Route 15,Gachibowli,1958
+2026-06-26,Route 1,Gachibowli,1621
+2026-06-26,Route 2,LB Nagar,2779
+2026-06-26,Route 3,Dilsukhnagar,2741
+2026-06-26,Route 4,Hitech City,2982
+2026-06-26,Route 5,Mehdipatnam,1939
+2026-06-26,Route 6,Secunderabad,1937
+2026-06-26,Route 7,Kukatpally,2112
+2026-06-26,Route 8,Gachibowli,2387
+2026-06-26,Route 9,Mehdipatnam,2893
+2026-06-26,Route 10,Kukatpally,802
+2026-06-26,Route 11,Hitech City,3299
+2026-06-26,Route 12,Gachibowli,2493
+2026-06-26,Route 13,Hitech City,1642
+2026-06-26,Route 14,Gachibowli,3226
+2026-06-26,Route 15,Gachibowli,2908
+2026-06-27,Route 1,Gachibowli,1484
+2026-06-27,Route 2,LB Nagar,784
+2026-06-27,Route 3,Dilsukhnagar,1135
+2026-06-27,Route 4,Hitech City,1027
+2026-06-27,Route 5,Mehdipatnam,1292
+2026-06-27,Route 6,Secunderabad,1227
+2026-06-27,Route 7,Kukatpally,1607
+2026-06-27,Route 8,Gachibowli,1105
+2026-06-27,Route 9,Mehdipatnam,768
+2026-06-27,Route 10,Kukatpally,615
+2026-06-27,Route 11,Hitech City,2077
+2026-06-27,Route 12,Gachibowli,789
+2026-06-27,Route 13,Hitech City,1481
+2026-06-27,Route 14,Gachibowli,1898
+2026-06-27,Route 15,Gachibowli,840
+2026-06-28,Route 1,Gachibowli,1387
+2026-06-28,Route 2,LB Nagar,1012
+2026-06-28,Route 3,Dilsukhnagar,1327
+2026-06-28,Route 4,Hitech City,1387
+2026-06-28,Route 5,Mehdipatnam,2054
+2026-06-28,Route 6,Secunderabad,2010
+2026-06-28,Route 7,Kukatpally,2155
+2026-06-28,Route 8,Gachibowli,946
+2026-06-28,Route 9,Mehdipatnam,1840
+2026-06-28,Route 10,Kukatpally,1184
+2026-06-28,Route 11,Hitech City,1051
+2026-06-28,Route 12,Gachibowli,1251
+2026-06-28,Route 13,Hitech City,895
+2026-06-28,Route 14,Gachibowli,1695
+2026-06-28,Route 15,Gachibowli,1518
+2026-06-29,Route 1,Gachibowli,1944
+2026-06-29,Route 2,LB Nagar,2464
+2026-06-29,Route 3,Dilsukhnagar,3694
+2026-06-29,Route 4,Hitech City,2002
+2026-06-29,Route 5,Mehdipatnam,1443
+2026-06-29,Route 6,Secunderabad,1854
+2026-06-29,Route 7,Kukatpally,2950
+2026-06-29,Route 8,Gachibowli,1248
+2026-06-29,Route 9,Mehdipatnam,3415
+2026-06-29,Route 10,Kukatpally,1298
+2026-06-29,Route 11,Hitech City,951
+2026-06-29,Route 12,Gachibowli,2880
+2026-06-29,Route 13,Hitech City,1120
+2026-06-29,Route 14,Gachibowli,1602
+2026-06-29,Route 15,Gachibowli,1079
+2026-06-30,Route 1,Gachibowli,881
+2026-06-30,Route 2,LB Nagar,3403
+2026-06-30,Route 3,Dilsukhnagar,1760
+2026-06-30,Route 4,Hitech City,1492
+2026-06-30,Route 5,Mehdipatnam,2776
+2026-06-30,Route 6,Secunderabad,3627
+2026-06-30,Route 7,Kukatpally,2811
+2026-06-30,Route 8,Gachibowli,2731
+2026-06-30,Route 9,Mehdipatnam,1367
+2026-06-30,Route 10,Kukatpally,1051
+2026-06-30,Route 11,Hitech City,1847
+2026-06-30,Route 12,Gachibowli,1309
+2026-06-30,Route 13,Hitech City,1175
+2026-06-30,Route 14,Gachibowli,3707
+2026-06-30,Route 15,Gachibowli,1111
+2026-07-01,Route 1,Gachibowli,2622
+2026-07-01,Route 2,LB Nagar,3483
+2026-07-01,Route 3,Dilsukhnagar,2511
+2026-07-01,Route 4,Hitech City,3159
+2026-07-01,Route 5,Mehdipatnam,2228
+2026-07-01,Route 6,Secunderabad,1382
+2026-07-01,Route 7,Kukatpally,3480
+2026-07-01,Route 8,Gachibowli,3174
+2026-07-01,Route 9,Mehdipatnam,894
+2026-07-01,Route 10,Kukatpally,1573
+2026-07-01,Route 11,Hitech City,3207
+2026-07-01,Route 12,Gachibowli,1077
+2026-07-01,Route 13,Hitech City,3230
+2026-07-01,Route 14,Gachibowli,1828
+2026-07-01,Route 15,Gachibowli,981
+2026-07-02,Route 1,Gachibowli,1415
+2026-07-02,Route 2,LB Nagar,1926
+2026-07-02,Route 3,Dilsukhnagar,2861
+2026-07-02,Route 4,Hitech City,1566
+2026-07-02,Route 5,Mehdipatnam,1974
+2026-07-02,Route 6,Secunderabad,2842
+2026-07-02,Route 7,Kukatpally,1981
+2026-07-02,Route 8,Gachibowli,1604
+2026-07-02,Route 9,Mehdipatnam,3031
+2026-07-02,Route 10,Kukatpally,2109
+2026-07-02,Route 11,Hitech City,1403
+2026-07-02,Route 12,Gachibowli,2204
+2026-07-02,Route 13,Hitech City,3381
+2026-07-02,Route 14,Gachibowli,1922
+2026-07-02,Route 15,Gachibowli,1814
+2026-07-03,Route 1,Gachibowli,3017
+2026-07-03,Route 2,LB Nagar,1073
+2026-07-03,Route 3,Dilsukhnagar,3891
+2026-07-03,Route 4,Hitech City,3046
+2026-07-03,Route 5,Mehdipatnam,2672
+2026-07-03,Route 6,Secunderabad,2495
+2026-07-03,Route 7,Kukatpally,2028
+2026-07-03,Route 8,Gachibowli,3083
+2026-07-03,Route 9,Mehdipatnam,3378
+2026-07-03,Route 10,Kukatpally,2055
+2026-07-03,Route 11,Hitech City,2120
+2026-07-03,Route 12,Gachibowli,2964
+2026-07-03,Route 13,Hitech City,2845
+2026-07-03,Route 14,Gachibowli,1086
+2026-07-03,Route 15,Gachibowli,1738
+2026-07-04,Route 1,Gachibowli,1677
+2026-07-04,Route 2,LB Nagar,1049
+2026-07-04,Route 3,Dilsukhnagar,847
+2026-07-04,Route 4,Hitech City,869
+2026-07-04,Route 5,Mehdipatnam,1613
+2026-07-04,Route 6,Secunderabad,2047
+2026-07-04,Route 7,Kukatpally,1515
+2026-07-04,Route 8,Gachibowli,1006
+2026-07-04,Route 9,Mehdipatnam,1202
+2026-07-04,Route 10,Kukatpally,954
+2026-07-04,Route 11,Hitech City,1336
+2026-07-04,Route 12,Gachibowli,1451
+2026-07-04,Route 13,Hitech City,2048
+2026-07-04,Route 14,Gachibowli,1209
+2026-07-04,Route 15,Gachibowli,1231
+2026-07-05,Route 1,Gachibowli,1355
+2026-07-05,Route 2,LB Nagar,1475
+2026-07-05,Route 3,Dilsukhnagar,1017
+2026-07-05,Route 4,Hitech City,938
+2026-07-05,Route 5,Mehdipatnam,1638
+2026-07-05,Route 6,Secunderabad,706
+2026-07-05,Route 7,Kukatpally,1337
+2026-07-05,Route 8,Gachibowli,986
+2026-07-05,Route 9,Mehdipatnam,1820
+2026-07-05,Route 10,Kukatpally,1342
+2026-07-05,Route 11,Hitech City,1472
+2026-07-05,Route 12,Gachibowli,1463
+2026-07-05,Route 13,Hitech City,2104
+2026-07-05,Route 14,Gachibowli,1935
+2026-07-05,Route 15,Gachibowli,415
+2026-07-06,Route 1,Gachibowli,1111
+2026-07-06,Route 2,LB Nagar,834
+2026-07-06,Route 3,Dilsukhnagar,3362
+2026-07-06,Route 4,Hitech City,3324
+2026-07-06,Route 5,Mehdipatnam,964
+2026-07-06,Route 6,Secunderabad,2381
+2026-07-06,Route 7,Kukatpally,2094
+2026-07-06,Route 8,Gachibowli,3273
+2026-07-06,Route 9,Mehdipatnam,893
+2026-07-06,Route 10,Kukatpally,2089
+2026-07-06,Route 11,Hitech City,1812
+2026-07-06,Route 12,Gachibowli,2176
+2026-07-06,Route 13,Hitech City,813
+2026-07-06,Route 14,Gachibowli,1591
+2026-07-06,Route 15,Gachibowli,2103
+2026-07-07,Route 1,Gachibowli,1194
+2026-07-07,Route 2,LB Nagar,1927
+2026-07-07,Route 3,Dilsukhnagar,3199
+2026-07-07,Route 4,Hitech City,1042
+2026-07-07,Route 5,Mehdipatnam,2715
+2026-07-07,Route 6,Secunderabad,1125
+2026-07-07,Route 7,Kukatpally,3014
+2026-07-07,Route 8,Gachibowli,2497
+2026-07-07,Route 9,Mehdipatnam,1008
+2026-07-07,Route 10,Kukatpally,2076
+2026-07-07,Route 11,Hitech City,1216
+2026-07-07,Route 12,Gachibowli,1889
+2026-07-07,Route 13,Hitech City,926
+2026-07-07,Route 14,Gachibowli,1890
+2026-07-07,Route 15,Gachibowli,2383
+2026-07-08,Route 1,Gachibowli,3097
+2026-07-08,Route 2,LB Nagar,2507
+2026-07-08,Route 3,Dilsukhnagar,2150
+2026-07-08,Route 4,Hitech City,759
+2026-07-08,Route 5,Mehdipatnam,2092
+2026-07-08,Route 6,Secunderabad,3041
+2026-07-08,Route 7,Kukatpally,2163
+2026-07-08,Route 8,Gachibowli,1361
+2026-07-08,Route 9,Mehdipatnam,3004
+2026-07-08,Route 10,Kukatpally,1018
+2026-07-08,Route 11,Hitech City,3344
+2026-07-08,Route 12,Gachibowli,1282
+2026-07-08,Route 13,Hitech City,1579
+2026-07-08,Route 14,Gachibowli,1750
+2026-07-08,Route 15,Gachibowli,3249
+2026-07-09,Route 1,Gachibowli,2343
+2026-07-09,Route 2,LB Nagar,2504
+2026-07-09,Route 3,Dilsukhnagar,3230
+2026-07-09,Route 4,Hitech City,1258
+2026-07-09,Route 5,Mehdipatnam,1566
+2026-07-09,Route 6,Secunderabad,3210
+2026-07-09,Route 7,Kukatpally,3101
+2026-07-09,Route 8,Gachibowli,1911
+2026-07-09,Route 9,Mehdipatnam,1610
+2026-07-09,Route 10,Kukatpally,3106
+2026-07-09,Route 11,Hitech City,1403
+2026-07-09,Route 12,Gachibowli,2973
+2026-07-09,Route 13,Hitech City,876
+2026-07-09,Route 14,Gachibowli,2518
+2026-07-09,Route 15,Gachibowli,3202
+2026-07-10,Route 1,Gachibowli,1985
+2026-07-10,Route 2,LB Nagar,2446
+2026-07-10,Route 3,Dilsukhnagar,2710
+2026-07-10,Route 4,Hitech City,3760
+2026-07-10,Route 5,Mehdipatnam,1243
+2026-07-10,Route 6,Secunderabad,2418
+2026-07-10,Route 7,Kukatpally,2260
+2026-07-10,Route 8,Gachibowli,682
+2026-07-10,Route 9,Mehdipatnam,2053
+2026-07-10,Route 10,Kukatpally,2629
+2026-07-10,Route 11,Hitech City,3235
+2026-07-10,Route 12,Gachibowli,2950
+2026-07-10,Route 13,Hitech City,2382
+2026-07-10,Route 14,Gachibowli,1144
+2026-07-10,Route 15,Gachibowli,1490
+2026-07-11,Route 1,Gachibowli,1014
+2026-07-11,Route 2,LB Nagar,1149
+2026-07-11,Route 3,Dilsukhnagar,1298
+2026-07-11,Route 4,Hitech City,2460
+2026-07-11,Route 5,Mehdipatnam,646
+2026-07-11,Route 6,Secunderabad,2172
+2026-07-11,Route 7,Kukatpally,1179
+2026-07-11,Route 8,Gachibowli,963
+2026-07-11,Route 9,Mehdipatnam,1522
+2026-07-11,Route 10,Kukatpally,1227
+2026-07-11,Route 11,Hitech City,519
+2026-07-11,Route 12,Gachibowli,1625
+2026-07-11,Route 13,Hitech City,1839
+2026-07-11,Route 14,Gachibowli,701
+2026-07-11,Route 15,Gachibowli,1059
+2026-07-12,Route 1,Gachibowli,548
+2026-07-12,Route 2,LB Nagar,1829
+2026-07-12,Route 3,Dilsukhnagar,1867
+2026-07-12,Route 4,Hitech City,2195
+2026-07-12,Route 5,Mehdipatnam,1963
+2026-07-12,Route 6,Secunderabad,799
+2026-07-12,Route 7,Kukatpally,998
+2026-07-12,Route 8,Gachibowli,1538
+2026-07-12,Route 9,Mehdipatnam,1103
+2026-07-12,Route 10,Kukatpally,1493
+2026-07-12,Route 11,Hitech City,1251
+2026-07-12,Route 12,Gachibowli,1743
+2026-07-12,Route 13,Hitech City,960
+2026-07-12,Route 14,Gachibowli,1948
+2026-07-12,Route 15,Gachibowli,697
+2026-07-13,Route 1,Gachibowli,1012
+2026-07-13,Route 2,LB Nagar,1464
+2026-07-13,Route 3,Dilsukhnagar,3413
+2026-07-13,Route 4,Hitech City,1172
+2026-07-13,Route 5,Mehdipatnam,1879
+2026-07-13,Route 6,Secunderabad,2649
+2026-07-13,Route 7,Kukatpally,769
+2026-07-13,Route 8,Gachibowli,1997
+2026-07-13,Route 9,Mehdipatnam,1119
+2026-07-13,Route 10,Kukatpally,1969
+2026-07-13,Route 11,Hitech City,1395
+2026-07-13,Route 12,Gachibowli,2251
+2026-07-13,Route 13,Hitech City,1684
+2026-07-13,Route 14,Gachibowli,2344
+2026-07-13,Route 15,Gachibowli,2380
+2026-07-14,Route 1,Gachibowli,3150
+2026-07-14,Route 2,LB Nagar,2299
+2026-07-14,Route 3,Dilsukhnagar,2738
+2026-07-14,Route 4,Hitech City,1802
+2026-07-14,Route 5,Mehdipatnam,535
+2026-07-14,Route 6,Secunderabad,1134
+2026-07-14,Route 7,Kukatpally,2052
+2026-07-14,Route 8,Gachibowli,3608
+2026-07-14,Route 9,Mehdipatnam,2589
+2026-07-14,Route 10,Kukatpally,1927
+2026-07-14,Route 11,Hitech City,1662
+2026-07-14,Route 12,Gachibowli,1616
+2026-07-14,Route 13,Hitech City,1463
+2026-07-14,Route 14,Gachibowli,3475
+2026-07-14,Route 15,Gachibowli,2229
+2026-07-15,Route 1,Gachibowli,2282
+2026-07-15,Route 2,LB Nagar,3440
+2026-07-15,Route 3,Dilsukhnagar,1203
+2026-07-15,Route 4,Hitech City,1733
+2026-07-15,Route 5,Mehdipatnam,1619
+2026-07-15,Route 6,Secunderabad,2288
+2026-07-15,Route 7,Kukatpally,961
+2026-07-15,Route 8,Gachibowli,2864
+2026-07-15,Route 9,Mehdipatnam,1275
+2026-07-15,Route 10,Kukatpally,1440
+2026-07-15,Route 11,Hitech City,2467
+2026-07-15,Route 12,Gachibowli,2509
+2026-07-15,Route 13,Hitech City,3354
+2026-07-15,Route 14,Gachibowli,2947
+2026-07-15,Route 15,Gachibowli,1937
+2026-07-16,Route 1,Gachibowli,2549
+2026-07-16,Route 2,LB Nagar,1160
+2026-07-16,Route 3,Dilsukhnagar,2521
+2026-07-16,Route 4,Hitech City,2624
+2026-07-16,Route 5,Mehdipatnam,2394
+2026-07-16,Route 6,Secunderabad,2902
+2026-07-16,Route 7,Kukatpally,3048
+2026-07-16,Route 8,Gachibowli,1273
+2026-07-16,Route 9,Mehdipatnam,2136
+2026-07-16,Route 10,Kukatpally,1536
+2026-07-16,Route 11,Hitech City,739
+2026-07-16,Route 12,Gachibowli,1887
+2026-07-16,Route 13,Hitech City,1770
+2026-07-16,Route 14,Gachibowli,1697
+2026-07-16,Route 15,Gachibowli,2268
+2026-07-17,Route 1,Gachibowli,1960
+2026-07-17,Route 2,LB Nagar,1159
+2026-07-17,Route 3,Dilsukhnagar,2139
+2026-07-17,Route 4,Hitech City,812
+2026-07-17,Route 5,Mehdipatnam,955
+2026-07-17,Route 6,Secunderabad,3197
+2026-07-17,Route 7,Kukatpally,2081
+2026-07-17,Route 8,Gachibowli,669
+2026-07-17,Route 9,Mehdipatnam,2379
+2026-07-17,Route 10,Kukatpally,2942
+2026-07-17,Route 11,Hitech City,1433
+2026-07-17,Route 12,Gachibowli,989
+2026-07-17,Route 13,Hitech City,3015
+2026-07-17,Route 14,Gachibowli,2322
+2026-07-17,Route 15,Gachibowli,2065
+2026-07-18,Route 1,Gachibowli,2117
+2026-07-18,Route 2,LB Nagar,2172
+2026-07-18,Route 3,Dilsukhnagar,1592
+2026-07-18,Route 4,Hitech City,611
+2026-07-18,Route 5,Mehdipatnam,1393
+2026-07-18,Route 6,Secunderabad,1279
+2026-07-18,Route 7,Kukatpally,1842
+2026-07-18,Route 8,Gachibowli,837
+2026-07-18,Route 9,Mehdipatnam,1803
+2026-07-18,Route 10,Kukatpally,2137
+2026-07-18,Route 11,Hitech City,1665
+2026-07-18,Route 12,Gachibowli,541
+2026-07-18,Route 13,Hitech City,1337
+2026-07-18,Route 14,Gachibowli,332
+2026-07-18,Route 15,Gachibowli,1210
+2026-07-19,Route 1,Gachibowli,1325
+2026-07-19,Route 2,LB Nagar,1378
+2026-07-19,Route 3,Dilsukhnagar,1103
+2026-07-19,Route 4,Hitech City,1381
+2026-07-19,Route 5,Mehdipatnam,1817
+2026-07-19,Route 6,Secunderabad,1875
+2026-07-19,Route 7,Kukatpally,1164
+2026-07-19,Route 8,Gachibowli,1560
+2026-07-19,Route 9,Mehdipatnam,451
+2026-07-19,Route 10,Kukatpally,1207
+2026-07-19,Route 11,Hitech City,894
+2026-07-19,Route 12,Gachibowli,1657
+2026-07-19,Route 13,Hitech City,2425
+2026-07-19,Route 14,Gachibowli,972
+2026-07-19,Route 15,Gachibowli,855
+2026-07-20,Route 1,Gachibowli,1413
+2026-07-20,Route 2,LB Nagar,2066
+2026-07-20,Route 3,Dilsukhnagar,3031
+2026-07-20,Route 4,Hitech City,1191
+2026-07-20,Route 5,Mehdipatnam,1447
+2026-07-20,Route 6,Secunderabad,2693
+2026-07-20,Route 7,Kukatpally,1178
+2026-07-20,Route 8,Gachibowli,1996
+2026-07-20,Route 9,Mehdipatnam,1224
+2026-07-20,Route 10,Kukatpally,2188
+2026-07-20,Route 11,Hitech City,2970
+2026-07-20,Route 12,Gachibowli,2030
+2026-07-20,Route 13,Hitech City,3276
+2026-07-20,Route 14,Gachibowli,2617
+2026-07-20,Route 15,Gachibowli,2614
+2026-07-21,Route 1,Gachibowli,2180
+2026-07-21,Route 2,LB Nagar,3055
+2026-07-21,Route 3,Dilsukhnagar,2298
+2026-07-21,Route 4,Hitech City,2644
+2026-07-21,Route 5,Mehdipatnam,2604
+2026-07-21,Route 6,Secunderabad,1136
+2026-07-21,Route 7,Kukatpally,1409
+2026-07-21,Route 8,Gachibowli,2630
+2026-07-21,Route 9,Mehdipatnam,2937
+2026-07-21,Route 10,Kukatpally,2163
+2026-07-21,Route 11,Hitech City,1919
+2026-07-21,Route 12,Gachibowli,2821
+2026-07-21,Route 13,Hitech City,2944
+2026-07-21,Route 14,Gachibowli,2569
+2026-07-21,Route 15,Gachibowli,2744
+2026-07-22,Route 1,Gachibowli,3321
+2026-07-22,Route 2,LB Nagar,3206
+2026-07-22,Route 3,Dilsukhnagar,1152
+2026-07-22,Route 4,Hitech City,1185
+2026-07-22,Route 5,Mehdipatnam,1284
+2026-07-22,Route 6,Secunderabad,2032
+2026-07-22,Route 7,Kukatpally,1260
+2026-07-22,Route 8,Gachibowli,3161
+2026-07-22,Route 9,Mehdipatnam,3023
+2026-07-22,Route 10,Kukatpally,2444
+2026-07-22,Route 11,Hitech City,916
+2026-07-22,Route 12,Gachibowli,1261
+2026-07-22,Route 13,Hitech City,2729
+2026-07-22,Route 14,Gachibowli,2560
+2026-07-22,Route 15,Gachibowli,2589
+2026-07-23,Route 1,Gachibowli,1260
+2026-07-23,Route 2,LB Nagar,900
+2026-07-23,Route 3,Dilsukhnagar,1943
+2026-07-23,Route 4,Hitech City,2734
+2026-07-23,Route 5,Mehdipatnam,1218
+2026-07-23,Route 6,Secunderabad,1235
+2026-07-23,Route 7,Kukatpally,2841
+2026-07-23,Route 8,Gachibowli,2210
+2026-07-23,Route 9,Mehdipatnam,3269
+2026-07-23,Route 10,Kukatpally,794
+2026-07-23,Route 11,Hitech City,2431
+2026-07-23,Route 12,Gachibowli,3066
+2026-07-23,Route 13,Hitech City,1919
+2026-07-23,Route 14,Gachibowli,2140
+2026-07-23,Route 15,Gachibowli,3168
+2026-07-24,Route 1,Gachibowli,3594
+2026-07-24,Route 2,LB Nagar,2249
+2026-07-24,Route 3,Dilsukhnagar,2808
+2026-07-24,Route 4,Hitech City,1486
+2026-07-24,Route 5,Mehdipatnam,885
+2026-07-24,Route 6,Secunderabad,2917
+2026-07-24,Route 7,Kukatpally,3182
+2026-07-24,Route 8,Gachibowli,1337
+2026-07-24,Route 9,Mehdipatnam,3512
+2026-07-24,Route 10,Kukatpally,1510
+2026-07-24,Route 11,Hitech City,1928
+2026-07-24,Route 12,Gachibowli,3144
+2026-07-24,Route 13,Hitech City,1041
+2026-07-24,Route 14,Gachibowli,3141
+2026-07-24,Route 15,Gachibowli,2058
+2026-07-25,Route 1,Gachibowli,1091
+2026-07-25,Route 2,LB Nagar,475
+2026-07-25,Route 3,Dilsukhnagar,1940
+2026-07-25,Route 4,Hitech City,2059
+2026-07-25,Route 5,Mehdipatnam,752
+2026-07-25,Route 6,Secunderabad,570
+2026-07-25,Route 7,Kukatpally,2092
+2026-07-25,Route 8,Gachibowli,2158
+2026-07-25,Route 9,Mehdipatnam,965
+2026-07-25,Route 10,Kukatpally,659
+2026-07-25,Route 11,Hitech City,800
+2026-07-25,Route 12,Gachibowli,2017
+2026-07-25,Route 13,Hitech City,1564
+2026-07-25,Route 14,Gachibowli,1314
+2026-07-25,Route 15,Gachibowli,1623
+2026-07-26,Route 1,Gachibowli,2361
+2026-07-26,Route 2,LB Nagar,852
+2026-07-26,Route 3,Dilsukhnagar,529
+2026-07-26,Route 4,Hitech City,1344
+2026-07-26,Route 5,Mehdipatnam,2295
+2026-07-26,Route 6,Secunderabad,215
+2026-07-26,Route 7,Kukatpally,2257
+2026-07-26,Route 8,Gachibowli,1587
+2026-07-26,Route 9,Mehdipatnam,1128
+2026-07-26,Route 10,Kukatpally,1939
+2026-07-26,Route 11,Hitech City,1522
+2026-07-26,Route 12,Gachibowli,2253
+2026-07-26,Route 13,Hitech City,630
+2026-07-26,Route 14,Gachibowli,2188
+2026-07-26,Route 15,Gachibowli,2028
+2026-07-27,Route 1,Gachibowli,1410
+2026-07-27,Route 2,LB Nagar,1379
+2026-07-27,Route 3,Dilsukhnagar,3279
+2026-07-27,Route 4,Hitech City,1806
+2026-07-27,Route 5,Mehdipatnam,2924
+2026-07-27,Route 6,Secunderabad,2191
+2026-07-27,Route 7,Kukatpally,768
+2026-07-27,Route 8,Gachibowli,988
+2026-07-27,Route 9,Mehdipatnam,1663
+2026-07-27,Route 10,Kukatpally,1841
+2026-07-27,Route 11,Hitech City,2742
+2026-07-27,Route 12,Gachibowli,1621
+2026-07-27,Route 13,Hitech City,1398
+2026-07-27,Route 14,Gachibowli,1866
+2026-07-27,Route 15,Gachibowli,1745
+2026-07-28,Route 1,Gachibowli,1896
+2026-07-28,Route 2,LB Nagar,1739
+2026-07-28,Route 3,Dilsukhnagar,3691
+2026-07-28,Route 4,Hitech City,1926
+2026-07-28,Route 5,Mehdipatnam,3623
+2026-07-28,Route 6,Secunderabad,3508
+2026-07-28,Route 7,Kukatpally,1601
+2026-07-28,Route 8,Gachibowli,3283
+2026-07-28,Route 9,Mehdipatnam,3613
+2026-07-28,Route 10,Kukatpally,1310
+2026-07-28,Route 11,Hitech City,2465
+2026-07-28,Route 12,Gachibowli,1753
+2026-07-28,Route 13,Hitech City,2198
+2026-07-28,Route 14,Gachibowli,2849
+2026-07-28,Route 15,Gachibowli,1239
+2026-07-29,Route 1,Gachibowli,1345
+2026-07-29,Route 2,LB Nagar,3213
+2026-07-29,Route 3,Dilsukhnagar,2702
+2026-07-29,Route 4,Hitech City,2980
+2026-07-29,Route 5,Mehdipatnam,3296
+2026-07-29,Route 6,Secunderabad,1856
+2026-07-29,Route 7,Kukatpally,2706
+2026-07-29,Route 8,Gachibowli,1757
+2026-07-29,Route 9,Mehdipatnam,2872
+2026-07-29,Route 10,Kukatpally,994
+2026-07-29,Route 11,Hitech City,3293
+2026-07-29,Route 12,Gachibowli,1380
+2026-07-29,Route 13,Hitech City,3626
+2026-07-29,Route 14,Gachibowli,1985
+2026-07-29,Route 15,Gachibowli,1638
+2026-07-30,Route 1,Gachibowli,3359
+2026-07-30,Route 2,LB Nagar,4022
+2026-07-30,Route 3,Dilsukhnagar,2930
+2026-07-30,Route 4,Hitech City,2574
+2026-07-30,Route 5,Mehdipatnam,3203
+2026-07-30,Route 6,Secunderabad,2266
+2026-07-30,Route 7,Kukatpally,3759
+2026-07-30,Route 8,Gachibowli,3972
+2026-07-30,Route 9,Mehdipatnam,2861
+2026-07-30,Route 10,Kukatpally,3746
+2026-07-30,Route 11,Hitech City,2711
+2026-07-30,Route 12,Gachibowli,3430
+2026-07-30,Route 13,Hitech City,3116
+2026-07-30,Route 14,Gachibowli,1274
+2026-07-30,Route 15,Gachibowli,1095

@@ -1,0 +1,24 @@
+name: Weekly Mobility Report
+
+on:
+  schedule:
+    # Every Monday 04:00 UTC = 09:30 AM IST — runs automatically, no manual trigger
+    - cron: "0 4 * * MON"
+  workflow_dispatch: {}  # allows manual test-run from the Actions tab too
+
+jobs:
+  send-report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pandas numpy
+      - run: python generate_data.py
+      - name: Generate and email weekly report
+        env:
+          REPORT_EMAIL_SENDER: ${{ secrets.REPORT_EMAIL_SENDER }}
+          REPORT_EMAIL_PASSWORD: ${{ secrets.REPORT_EMAIL_PASSWORD }}
+        run: |
+          python -c "from weekly_report import run; run(recipients=['planner@example-city.gov.in'], dry_run=False)"
