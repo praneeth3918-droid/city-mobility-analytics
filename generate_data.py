@@ -1,16 +1,4 @@
-"""
-generate_data.py
-Generates synthetic-but-realistic mobility datasets for the City Smart Mobility
-Analytics Platform capstone, modeled on the structure of publicly available
-government mobility data (data.gov.in traffic/transport datasets, GTFS ridership
-formats, and MoRTH road accident data schemas).
 
-NOTE: Real data.gov.in datasets change access/format frequently and are not
-reliably scrapeable in a short window. This generator produces data with the
-SAME SCHEMA and REALISTIC DISTRIBUTIONS as those public sources, seeded so
-results are reproducible. Documented clearly in README as the data sourcing
-approach for this build.
-"""
 import numpy as np
 import pandas as pd
 from datetime import datetime, timedelta
