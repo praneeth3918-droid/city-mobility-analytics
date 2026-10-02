@@ -9,8 +9,8 @@ is trending, which intersections are highest-risk for accidents, and a
 plain-English policy report backed entirely by the data.
 
 ## Live demo
-- Live app: `<ADD STREAMLIT CLOUD URL HERE AFTER DEPLOY>`
-- Demo video: `<ADD 3-MIN WALKTHROUGH LINK HERE>`
+- Live app: https://city-mobility-analytics-hplesqgfms3a445gedbgav.streamlit.app/
+
 
 ## The problem
 
